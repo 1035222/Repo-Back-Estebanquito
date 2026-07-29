@@ -1,9 +1,9 @@
 import { Router } from "express";
-import { getReportes, getReporteByUsuario } from "../controllers/reportes.controller.js";
+import { getReporteByUsuario } from "../controllers/reportes.controller.js";
 
 const router = Router();
 
-router.get("/", getReportes);
+// Reporte financiero por usuario
 router.get("/:usuario_id", getReporteByUsuario);
 
 export default router;

@@ -1,5 +1,5 @@
 import { Router } from "express";
-import { getUsuarios, loginUsuario } from "../controllers/usuarios.controller.js";
+import { getUsuarios, loginUsuario, getUsuarioById } from "../controllers/usuarios.controller.js"; // 👈 aquí añadimos getUsuarioById
 
 const router = Router();
 
@@ -8,5 +8,8 @@ router.get("/", getUsuarios);
 
 // Login del usuario
 router.post("/login", loginUsuario);
+
+// Obtener usuario por ID
+router.get("/:id", getUsuarioById);
 
 export default router;
